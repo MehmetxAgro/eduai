@@ -1,2 +1,0 @@
-# eduai
-eğitim projesi 
